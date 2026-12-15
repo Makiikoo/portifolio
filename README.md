@@ -1,32 +1,69 @@
-# React + TypeScript + Vite
+# Portfólio Pessoal — Júnior Campos
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Portfólio pessoal desenvolvido para apresentar minha trajetória, projetos e formas de contato como desenvolvedor front-end. A interface tem identidade visual inspirada em tecnologia e cibersegurança, com animações e efeitos interativos.
 
-Currently, two official plugins are available:
+## Funcionalidades
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Seções Hero, Sobre, Projetos e Contato
+- Animações de revelação das seções ao rolar a página
+- Efeito visual Matrix Rain ao fundo
+- Alternância de efeito CRT pelo cabeçalho
+- Ícones com Lucide React
+- Layout responsivo com Tailwind CSS
 
-## React Compiler
+## Tecnologias
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
+- Lucide React
+- Oxlint
 
-## Expanding the Oxlint configuration
+## Estrutura do projeto
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+```text
+src/
+├── components/
+│   ├── Footer/
+│   ├── Header/
+│   ├── MatrixRain/
+│   ├── Reveal/
+│   └── SystemModal.tsx
+├── Hooks/
+├── sections/
+│   ├── About/
+│   ├── Contact/
+│   ├── Hero/
+│   └── Projects/
+├── App.tsx
+└── main.tsx
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+## Como executar
+
+Pré-requisito: Node.js instalado.
+
+```bash
+npm install
+npm run dev
+```
+
+Depois, acesse o endereço exibido no terminal pelo Vite.
+
+## Scripts disponíveis
+
+```bash
+npm run dev      # inicia o ambiente de desenvolvimento
+npm run build    # gera a versão de produção
+npm run lint     # executa a verificação de código com Oxlint
+npm run preview  # visualiza localmente a versão de produção
+```
+
+## Autor
+
+**Júnior Campos** — Desenvolvedor Front-End Júnior
+
+- GitHub: [github.com/Makiikoo](https://github.com/Makiikoo)
+- LinkedIn: [linkedin.com/in/juniorcamposdev](https://www.linkedin.com/in/juniorcamposdev)
+- E-mail: juniorbio20@gmail.com
